@@ -1,0 +1,11 @@
+{
+  "subscriptions": {
+    "5305261101": {
+      "active": true,
+      "tier": "Eco Pro",
+      "expires": "2027-12-31",
+      "devices": ["45A2C438"],
+      "note": "Пример: Telegram ID -> подписка -> разрешённые устройства"
+    }
+  }
+}
